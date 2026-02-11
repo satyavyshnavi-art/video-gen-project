@@ -19,7 +19,7 @@ export const RemotionRoot: React.FC = () => {
         }}
         calculateMetadata={({ props }) => {
           const { segments } = props;
-          const transitionDuration = 10; // 0.33s smooth random transitions
+          const transitionDuration = 20; // 0.67s smooth spring-based transitions
           const totalTransitions = Math.max(0, segments.length - 1) * transitionDuration;
           const totalSegmentDuration = segments.reduce((sum, seg) => sum + seg.duration, 0);
           const totalDuration = totalSegmentDuration + totalTransitions;
