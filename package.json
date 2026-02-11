@@ -1,0 +1,42 @@
+{
+  "name": "vyshnavi_work_progress",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "render": "ts-node src/cli/render.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/satyavyshnavi-art/vyshnavi_work_progress.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/satyavyshnavi-art/vyshnavi_work_progress/issues"
+  },
+  "homepage": "https://github.com/satyavyshnavi-art/vyshnavi_work_progress#readme",
+  "dependencies": {
+    "@google-cloud/speech": "^7.2.1",
+    "@remotion/cli": "^4.0.419",
+    "@remotion/google-fonts": "^4.0.419",
+    "@remotion/transitions": "^4.0.419",
+    "adm-zip": "^0.5.16",
+    "dotenv": "^17.2.4",
+    "openai": "^6.18.0",
+    "react": "^19.2.4",
+    "remotion": "^4.0.419"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "^4.0.419",
+    "@remotion/renderer": "^4.0.419",
+    "@types/adm-zip": "^0.5.7",
+    "@types/node": "^25.2.1",
+    "@types/react": "^19.2.13",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

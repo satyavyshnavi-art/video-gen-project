@@ -1,0 +1,9 @@
+node_modules/
+.remotion/
+temp/
+output/
+*.zip
+*.mp4
+*.mp3
+.DS_Store
+.env
